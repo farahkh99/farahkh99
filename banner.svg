@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title">
+  <title id="title">Farah Khoury — Full-Stack Software Engineer</title>
+  <defs>
+    <radialGradient id="sky" cx="80%" cy="78%" r="54%">
+      <stop stop-color="#762810"/>
+      <stop offset=".5" stop-color="#24130f"/>
+      <stop offset="1" stop-color="#0a0b0e"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ff5916"/>
+      <stop offset="1" stop-color="#ffa042"/>
+    </linearGradient>
+    <linearGradient id="haze">
+      <stop offset=".39" stop-color="#0a0b0e"/>
+      <stop offset=".68" stop-color="#0a0b0e" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="260" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="260" fill="url(#sky)"/>
+    <circle cx="955" cy="166" r="142" fill="url(#sun)"/>
+    <path fill="#c44f19" d="M470 230 695 184 766 136 830 160 857 147 870 149 920 122 947 137 985 119 1067 158 1124 129 1200 154V260H470Z"/>
+    <path fill="#823212" d="M470 218 657 190 714 172 750 180 814 144 859 169 905 155 936 163 974 141 986 142 1023 112 1036 118 1053 102 1070 123 1081 129 1108 152 1166 135 1200 138V260H470Z"/>
+    <path fill="#4e2113" d="M465 230 666 213 737 179 750 185 788 170 836 190 887 169 922 175 981 151 1009 162 1031 147 1050 158 1091 143 1106 151 1163 111 1176 116 1200 93V260H465Z"/>
+    <path fill="#271611" d="M460 256 670 197 701 206 752 195 794 207 891 188 913 195 1001 176 1040 183 1090 165 1109 169 1200 125V260H460Z"/>
+    <path fill="#100f10" d="M460 250 691 215 805 232 901 214 985 207 1059 188 1108 191 1200 160V260H460Z"/>
+    <path fill="#0a0b0e" d="M460 259 789 247 892 231 958 241 1105 211 1200 204V260H460Z"/>
+    <rect width="1200" height="260" fill="url(#haze)"/>
+    <g font-family="Inter,Arial,Helvetica,sans-serif">
+      <text x="60" y="127" fill="#fffaf6" font-size="94" font-weight="700" letter-spacing="-4">Farah Khoury<tspan fill="#ff7136">.</tspan></text>
+      <text x="66" y="190" fill="#ff8a52" font-size="41" letter-spacing="-1">Full-Stack Software Engineer</text>
+    </g>
+  </g>
+</svg>
