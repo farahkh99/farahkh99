@@ -9,7 +9,7 @@ I’m based in Israel and open to full-stack and backend engineering roles.
 ## Explore the code
 
 **[Attendance sync · Python and SQLite](https://www.farah-khoury.com/code/attendance-sync)**<br>
-What happens when the server saves a clock-in but its reply gets lost? The device retries, and the receiver recognizes the event without recording it twice. [Step through the retry](https://www.farah-khoury.com/#clock-demo) or open `test_sync.py` in the code viewer to read all eight tests.
+What happens when the server saves a clock-in but its reply gets lost? The device retries, and the receiver recognizes the event without recording it twice. [Step through the retry](https://www.farah-khoury.com/#clock-demo) or [read all eight Python tests](https://www.farah-khoury.com/code/attendance-sync#test_sync.py).
 
 **[HealthySteps · React and TypeScript](https://www.farah-khoury.com/code/healthysteps)**<br>
 [Try the water tracker](https://www.farah-khoury.com/projects/healthysteps#healthysteps-demo). Log a glass, switch days and undo an entry. The chart and progress indicator both read from the same daily counts.
